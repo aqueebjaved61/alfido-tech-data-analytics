@@ -1,0 +1,295 @@
+{
+  "dataset": {
+    "file": "alfido_internship_funnel.csv",
+    "is_simulated": true,
+    "raw_rows": 12140,
+    "exact_duplicates_removed": 140,
+    "clean_interns": 12000,
+    "date_min": "2025-01-01",
+    "date_max": "2026-06-30",
+    "latency_glitches_fixed": 48,
+    "missing_city_tier_fixed": 540,
+    "missing_prior_proj_fixed": 600,
+    "total_revenue_inr": 567583,
+    "paid_certifications": 2017,
+    "overall_offer_accept_pct": 74.71,
+    "overall_task1_pct": 51.58,
+    "overall_task3_pct": 32.02,
+    "overall_cert_pct": 25.22,
+    "logistic_auc": 0.7859,
+    "logistic_acc_pct": 73.01
+  },
+  "funnel": [
+    {
+      "Stage": "1. Applied",
+      "Interns": 12000,
+      "Cumulative_%": 100.0,
+      "Step_Retention_%": 100.0,
+      "Step_DropOff_%": 0.0
+    },
+    {
+      "Stage": "2. Offer Accepted",
+      "Interns": 8965,
+      "Cumulative_%": 74.71,
+      "Step_Retention_%": 74.71,
+      "Step_DropOff_%": 25.29
+    },
+    {
+      "Stage": "3. Task 1 Submitted",
+      "Interns": 6189,
+      "Cumulative_%": 51.58,
+      "Step_Retention_%": 69.04,
+      "Step_DropOff_%": 30.96
+    },
+    {
+      "Stage": "4. Task 2 Submitted",
+      "Interns": 5034,
+      "Cumulative_%": 41.95,
+      "Step_Retention_%": 81.34,
+      "Step_DropOff_%": 18.66
+    },
+    {
+      "Stage": "5. Task 3 Completed",
+      "Interns": 3842,
+      "Cumulative_%": 32.02,
+      "Step_Retention_%": 76.32,
+      "Step_DropOff_%": 23.68
+    },
+    {
+      "Stage": "6. Certified / LOR",
+      "Interns": 3027,
+      "Cumulative_%": 25.22,
+      "Step_Retention_%": 78.79,
+      "Step_DropOff_%": 21.21
+    }
+  ],
+  "latency_bands": [
+    {
+      "Offer_Latency_Band": "<=24h (Fast)",
+      "Applicants": 3343,
+      "Offer_Accept_Rate": 0.86,
+      "Task3_Rate": 0.38,
+      "Offer_Accept_%": 86.36,
+      "Task3_%": 37.51
+    },
+    {
+      "Offer_Latency_Band": "24-48h (Standard)",
+      "Applicants": 5530,
+      "Offer_Accept_Rate": 0.79,
+      "Task3_Rate": 0.33,
+      "Offer_Accept_%": 78.54,
+      "Task3_%": 33.15
+    },
+    {
+      "Offer_Latency_Band": ">48h (Delayed)",
+      "Applicants": 3127,
+      "Offer_Accept_Rate": 0.55,
+      "Task3_Rate": 0.24,
+      "Offer_Accept_%": 55.48,
+      "Task3_%": 24.14
+    }
+  ],
+  "mentor_impact": [
+    {
+      "Mentor_Session_Attended": 0,
+      "Accepters": 4036,
+      "Task1_Rate": 0.46,
+      "Task3_Rate": 0.17,
+      "Cert_Rate": 0.13,
+      "Median_Task1_Delay": 8.1,
+      "Task1_%": 46.43,
+      "Task3_%": 17.39,
+      "Cert_%": 13.28
+    },
+    {
+      "Mentor_Session_Attended": 1,
+      "Accepters": 4929,
+      "Task1_Rate": 0.88,
+      "Task3_Rate": 0.64,
+      "Cert_Rate": 0.51,
+      "Median_Task1_Delay": 3.6,
+      "Task1_%": 87.54,
+      "Task3_%": 63.7,
+      "Cert_%": 50.54
+    }
+  ],
+  "discord_mentor_matrix": {
+    "0": {
+      "0d (Silent)": 10.29,
+      "1-5d (Light)": 16.94,
+      "6+d (Active)": 23.9
+    },
+    "1": {
+      "0d (Silent)": NaN,
+      "1-5d (Light)": 47.0,
+      "6+d (Active)": 65.32
+    }
+  },
+  "channels": [
+    {
+      "Intake_Channel": "Campus Referral",
+      "Applicants": 1961,
+      "Revenue_INR": 179844,
+      "Median_Offer_Hrs": 30.15,
+      "Offer_Accept_%": 84.04,
+      "Task3_%": 40.44,
+      "Certified_%": 33.45,
+      "Rev_Per_Applicant_INR": 91.71
+    },
+    {
+      "Intake_Channel": "Organic Search",
+      "Applicants": 977,
+      "Revenue_INR": 73148,
+      "Median_Offer_Hrs": 29.05,
+      "Offer_Accept_%": 82.4,
+      "Task3_%": 34.19,
+      "Certified_%": 25.79,
+      "Rev_Per_Applicant_INR": 74.87
+    },
+    {
+      "Intake_Channel": "LinkedIn",
+      "Applicants": 3329,
+      "Revenue_INR": 234075,
+      "Median_Offer_Hrs": 30.5,
+      "Offer_Accept_%": 77.65,
+      "Task3_%": 33.7,
+      "Certified_%": 24.78,
+      "Rev_Per_Applicant_INR": 70.31
+    },
+    {
+      "Intake_Channel": "AICTE Portal",
+      "Applicants": 4282,
+      "Revenue_INR": 0,
+      "Median_Offer_Hrs": 39.85,
+      "Offer_Accept_%": 69.64,
+      "Task3_%": 28.33,
+      "Certified_%": 23.59,
+      "Rev_Per_Applicant_INR": 0.0
+    },
+    {
+      "Intake_Channel": "Instagram Reels",
+      "Applicants": 1451,
+      "Revenue_INR": 80516,
+      "Median_Offer_Hrs": 30.0,
+      "Offer_Accept_%": 65.13,
+      "Task3_%": 26.19,
+      "Certified_%": 19.57,
+      "Rev_Per_Applicant_INR": 55.49
+    }
+  ],
+  "tracks": [
+    {
+      "Track": "Data Analytics & BI",
+      "Applicants": 2920,
+      "Revenue_INR": 148578,
+      "Offer_Accept_%": 74.14,
+      "Task3_%": 33.66,
+      "Certified_%": 26.92
+    },
+    {
+      "Track": "Python Development",
+      "Applicants": 2579,
+      "Revenue_INR": 117977,
+      "Offer_Accept_%": 74.49,
+      "Task3_%": 32.69,
+      "Certified_%": 25.13
+    },
+    {
+      "Track": "UI/UX Design",
+      "Applicants": 1198,
+      "Revenue_INR": 58894,
+      "Offer_Accept_%": 72.45,
+      "Task3_%": 31.97,
+      "Certified_%": 25.54
+    },
+    {
+      "Track": "Cybersecurity",
+      "Applicants": 936,
+      "Revenue_INR": 41347,
+      "Offer_Accept_%": 76.5,
+      "Task3_%": 31.41,
+      "Certified_%": 24.47
+    },
+    {
+      "Track": "Full-Stack Web Dev",
+      "Applicants": 2389,
+      "Revenue_INR": 113503,
+      "Offer_Accept_%": 75.76,
+      "Task3_%": 31.39,
+      "Certified_%": 24.61
+    },
+    {
+      "Track": "AI / Machine Learning",
+      "Applicants": 1978,
+      "Revenue_INR": 87284,
+      "Offer_Accept_%": 75.08,
+      "Task3_%": 29.78,
+      "Certified_%": 23.76
+    }
+  ],
+  "durations": [
+    {
+      "Cohort_Duration": "45-Day Sprint",
+      "Applicants": 6163,
+      "Revenue_INR": 209149,
+      "Task3_%": 32.24,
+      "Certified_%": 25.46
+    },
+    {
+      "Cohort_Duration": "2-Month Standard",
+      "Applicants": 3671,
+      "Revenue_INR": 184782,
+      "Task3_%": 31.79,
+      "Certified_%": 25.28
+    },
+    {
+      "Cohort_Duration": "3-Month Capstone",
+      "Applicants": 2166,
+      "Revenue_INR": 173652,
+      "Task3_%": 31.76,
+      "Certified_%": 24.47
+    }
+  ],
+  "top_drivers": [
+    {
+      "Feature": "Mentor_Session_Attended",
+      "Std_Coef": 0.664,
+      "Odds_Ratio_1SD": 1.942
+    },
+    {
+      "Feature": "Discord_Active_Days",
+      "Std_Coef": 0.512,
+      "Odds_Ratio_1SD": 1.669
+    },
+    {
+      "Feature": "Prior_Projects",
+      "Std_Coef": 0.168,
+      "Odds_Ratio_1SD": 1.182
+    },
+    {
+      "Feature": "Track_Data Analytics & BI",
+      "Std_Coef": 0.095,
+      "Odds_Ratio_1SD": 1.1
+    },
+    {
+      "Feature": "Track_UI/UX Design",
+      "Std_Coef": 0.09,
+      "Odds_Ratio_1SD": 1.094
+    },
+    {
+      "Feature": "Track_Python Development",
+      "Std_Coef": 0.088,
+      "Odds_Ratio_1SD": 1.092
+    },
+    {
+      "Feature": "Track_Full-Stack Web Dev",
+      "Std_Coef": 0.018,
+      "Odds_Ratio_1SD": 1.018
+    },
+    {
+      "Feature": "Intake_Channel_Campus Referral",
+      "Std_Coef": 0.016,
+      "Odds_Ratio_1SD": 1.016
+    }
+  ]
+}

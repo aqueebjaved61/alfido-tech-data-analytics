@@ -1,0 +1,11 @@
+# Python & Jupyter caches
+.venv/
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.pyc
+
+# Large raw Kaggle CSV datasets (>20 MB; host on Google Drive)
+*.zip
+alfido-customer-behavior/data/*.csv
+alfido-website-traffic/data/*.csv

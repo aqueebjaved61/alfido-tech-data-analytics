@@ -1,0 +1,582 @@
+{
+  "dataset": {
+    "file": "traffic.csv",
+    "total_events": 226278,
+    "exact_row_collisions": 103711,
+    "date_min": "2021-08-19",
+    "date_max": "2021-08-25",
+    "days": 7,
+    "pageviews": 142015,
+    "clicks": 55732,
+    "previews": 28531,
+    "overall_ctr_pct": 39.24,
+    "overall_preview_rate_pct": 20.09,
+    "est_unengaged_pct": 40.67,
+    "unique_links": 3839,
+    "unique_artists": 2420,
+    "unique_tracks": 3563,
+    "unique_countries": 212,
+    "unique_cities": 11993,
+    "unknown_city_events": 16672,
+    "unknown_city_pct": 7.37,
+    "missing_isrc_events": 7121,
+    "missing_isrc_pct": 3.15,
+    "missing_geo_events": 11,
+    "hi200_count": 113,
+    "hi200_pct_links": 2.94,
+    "hi200_pv_share_pct": 84.34,
+    "preview_ctr_corr_r": -0.4782,
+    "preview_ctr_corr_p": "4.84e-11",
+    "top_link_share_pct": 18.05
+  },
+  "daily": [
+    {
+      "date": "2021-08-19",
+      "day": "Thu (08-19)",
+      "pageview": 22366,
+      "preview": 3788,
+      "click": 9207,
+      "total": 35361,
+      "ctr_pct": 41.17,
+      "preview_rate_pct": 16.94
+    },
+    {
+      "date": "2021-08-20",
+      "day": "Fri (08-20)",
+      "pageview": 21382,
+      "preview": 4222,
+      "click": 8508,
+      "total": 34112,
+      "ctr_pct": 39.79,
+      "preview_rate_pct": 19.75
+    },
+    {
+      "date": "2021-08-21",
+      "day": "Sat (08-21)",
+      "pageview": 21349,
+      "preview": 4663,
+      "click": 8071,
+      "total": 34083,
+      "ctr_pct": 37.81,
+      "preview_rate_pct": 21.84
+    },
+    {
+      "date": "2021-08-22",
+      "day": "Sun (08-22)",
+      "pageview": 20430,
+      "preview": 4349,
+      "click": 7854,
+      "total": 32633,
+      "ctr_pct": 38.44,
+      "preview_rate_pct": 21.29
+    },
+    {
+      "date": "2021-08-23",
+      "day": "Mon (08-23)",
+      "pageview": 18646,
+      "preview": 3847,
+      "click": 7315,
+      "total": 29808,
+      "ctr_pct": 39.23,
+      "preview_rate_pct": 20.63
+    },
+    {
+      "date": "2021-08-24",
+      "day": "Tue (08-24)",
+      "pageview": 18693,
+      "preview": 3840,
+      "click": 7301,
+      "total": 29834,
+      "ctr_pct": 39.06,
+      "preview_rate_pct": 20.54
+    },
+    {
+      "date": "2021-08-25",
+      "day": "Wed (08-25)",
+      "pageview": 19149,
+      "preview": 3822,
+      "click": 7476,
+      "total": 30447,
+      "ctr_pct": 39.04,
+      "preview_rate_pct": 19.96
+    }
+  ],
+  "top_countries": [
+    {
+      "country": "Saudi Arabia",
+      "pageview": 28873,
+      "preview": 8966,
+      "click": 9495,
+      "PV_Share_%": 20.33,
+      "CTR_%": 32.89,
+      "Preview_Rate_%": 31.05,
+      "Unengaged_Est_%": 36.06
+    },
+    {
+      "country": "India",
+      "pageview": 27286,
+      "preview": 4097,
+      "click": 11609,
+      "PV_Share_%": 19.21,
+      "CTR_%": 42.55,
+      "Preview_Rate_%": 15.02,
+      "Unengaged_Est_%": 42.44
+    },
+    {
+      "country": "United States",
+      "pageview": 20839,
+      "preview": 2186,
+      "click": 9533,
+      "PV_Share_%": 14.67,
+      "CTR_%": 45.75,
+      "Preview_Rate_%": 10.49,
+      "Unengaged_Est_%": 43.76
+    },
+    {
+      "country": "France",
+      "pageview": 9674,
+      "preview": 1933,
+      "click": 4054,
+      "PV_Share_%": 6.81,
+      "CTR_%": 41.91,
+      "Preview_Rate_%": 19.98,
+      "Unengaged_Est_%": 38.11
+    },
+    {
+      "country": "Iraq",
+      "pageview": 4897,
+      "preview": 1527,
+      "click": 1836,
+      "PV_Share_%": 3.45,
+      "CTR_%": 37.49,
+      "Preview_Rate_%": 31.18,
+      "Unengaged_Est_%": 31.33
+    },
+    {
+      "country": "United Kingdom",
+      "pageview": 3845,
+      "preview": 608,
+      "click": 1517,
+      "PV_Share_%": 2.71,
+      "CTR_%": 39.45,
+      "Preview_Rate_%": 15.81,
+      "Unengaged_Est_%": 44.73
+    },
+    {
+      "country": "Pakistan",
+      "pageview": 3212,
+      "preview": 779,
+      "click": 1653,
+      "PV_Share_%": 2.26,
+      "CTR_%": 51.46,
+      "Preview_Rate_%": 24.25,
+      "Unengaged_Est_%": 24.28
+    },
+    {
+      "country": "Germany",
+      "pageview": 3141,
+      "preview": 428,
+      "click": 1225,
+      "PV_Share_%": 2.21,
+      "CTR_%": 39.0,
+      "Preview_Rate_%": 13.63,
+      "Unengaged_Est_%": 47.37
+    },
+    {
+      "country": "Turkey",
+      "pageview": 2462,
+      "preview": 398,
+      "click": 654,
+      "PV_Share_%": 1.73,
+      "CTR_%": 26.56,
+      "Preview_Rate_%": 16.17,
+      "Unengaged_Est_%": 57.27
+    },
+    {
+      "country": "United Arab Emirates",
+      "pageview": 2335,
+      "preview": 601,
+      "click": 766,
+      "PV_Share_%": 1.64,
+      "CTR_%": 32.81,
+      "Preview_Rate_%": 25.74,
+      "Unengaged_Est_%": 41.46
+    }
+  ],
+  "top_cities": [
+    {
+      "country": "Saudi Arabia",
+      "city": "Jeddah",
+      "pageview": 13898,
+      "preview": 4320,
+      "click": 4573,
+      "CTR_%": 32.9
+    },
+    {
+      "country": "Saudi Arabia",
+      "city": "Riyadh",
+      "pageview": 10579,
+      "preview": 3303,
+      "click": 3572,
+      "CTR_%": 33.77
+    },
+    {
+      "country": "India",
+      "city": "Hyderabad",
+      "pageview": 2366,
+      "preview": 386,
+      "click": 845,
+      "CTR_%": 35.71
+    },
+    {
+      "country": "Saudi Arabia",
+      "city": "Dammam",
+      "pageview": 2031,
+      "preview": 628,
+      "click": 617,
+      "CTR_%": 30.38
+    },
+    {
+      "country": "Kuwait",
+      "city": "Kuwait City",
+      "pageview": 1806,
+      "preview": 497,
+      "click": 707,
+      "CTR_%": 39.15
+    },
+    {
+      "country": "Iraq",
+      "city": "Erbil",
+      "pageview": 1785,
+      "preview": 586,
+      "click": 734,
+      "CTR_%": 41.12
+    },
+    {
+      "country": "India",
+      "city": "Lucknow",
+      "pageview": 1755,
+      "preview": 230,
+      "click": 823,
+      "CTR_%": 46.89
+    },
+    {
+      "country": "Oman",
+      "city": "Muscat",
+      "pageview": 1722,
+      "preview": 496,
+      "click": 499,
+      "CTR_%": 28.98
+    },
+    {
+      "country": "India",
+      "city": "Delhi",
+      "pageview": 1637,
+      "preview": 242,
+      "click": 686,
+      "CTR_%": 41.91
+    },
+    {
+      "country": "India",
+      "city": "Bengaluru",
+      "pageview": 1595,
+      "preview": 265,
+      "click": 593,
+      "CTR_%": 37.18
+    }
+  ],
+  "top_links": [
+    {
+      "linkid": "2d896d31-97b6-4869-967b-1c5fb9cd4bb8",
+      "artist": "Tesher",
+      "track": "Jalebi Baby",
+      "pageview": 25175,
+      "preview": 5974,
+      "click": 9692,
+      "total_events": 40841,
+      "CTR_%": 38.5,
+      "Preview_%": 23.73,
+      "PV_Share_%": 17.73
+    },
+    {
+      "linkid": "522da5cc-8177-4140-97a7-a84fdb4caf1c",
+      "artist": "Anne-Marie",
+      "track": "Beautiful",
+      "pageview": 6600,
+      "preview": 1605,
+      "click": 2109,
+      "total_events": 10314,
+      "CTR_%": 31.95,
+      "Preview_%": 24.32,
+      "PV_Share_%": 4.65
+    },
+    {
+      "linkid": "e849515b-929d-44c8-a505-e7622f1827e9",
+      "artist": "Tundra Beats",
+      "track": "Beautiful Day",
+      "pageview": 5981,
+      "preview": 1571,
+      "click": 2198,
+      "total_events": 9750,
+      "CTR_%": 36.75,
+      "Preview_%": 26.27,
+      "PV_Share_%": 4.21
+    },
+    {
+      "linkid": "c2c876ab-b093-4750-9449-6b4913da6af3",
+      "artist": "Surf Mesa, Emilee",
+      "track": "ily (i love you baby) (feat. Emilee)",
+      "pageview": 4303,
+      "preview": 1001,
+      "click": 1429,
+      "total_events": 6733,
+      "CTR_%": 33.21,
+      "Preview_%": 23.26,
+      "PV_Share_%": 3.03
+    },
+    {
+      "linkid": "23199824-9cf5-4b98-942a-34965c3b0cc2",
+      "artist": "Reyanna Maria",
+      "track": "So Pretty",
+      "pageview": 3532,
+      "preview": 718,
+      "click": 1187,
+      "total_events": 5437,
+      "CTR_%": 33.61,
+      "Preview_%": 20.33,
+      "PV_Share_%": 2.49
+    },
+    {
+      "linkid": "97105aff-3e40-4c2e-bfeb-563b55e8f5dd",
+      "artist": "50 Cent, Olivia",
+      "track": "Candy Shop",
+      "pageview": 3407,
+      "preview": 849,
+      "click": 1111,
+      "total_events": 5367,
+      "CTR_%": 32.61,
+      "Preview_%": 24.92,
+      "PV_Share_%": 2.4
+    },
+    {
+      "linkid": "681d888a-59ce-4acb-b7c5-95dab0c063d9",
+      "artist": "DMNDS, Strange Fruits Music, Fallen Roses, Lujavo, Nito-Onna",
+      "track": "Calabria (feat. Lujavo & Nito-Onna)",
+      "pageview": 3354,
+      "preview": 658,
+      "click": 1500,
+      "total_events": 5512,
+      "CTR_%": 44.72,
+      "Preview_%": 19.62,
+      "PV_Share_%": 2.36
+    },
+    {
+      "linkid": "d5317591-872a-487d-87cb-10a516643d5f",
+      "artist": "Shawn Mendes, Tainy",
+      "track": "Summer of Love (Shawn Mendes & Tainy)",
+      "pageview": 3299,
+      "preview": 700,
+      "click": 1353,
+      "total_events": 5352,
+      "CTR_%": 41.01,
+      "Preview_%": 21.22,
+      "PV_Share_%": 2.32
+    },
+    {
+      "linkid": "a82e72d8-523f-43ab-9fd0-992605d54b4e",
+      "artist": "Roddy Ricch",
+      "track": "Late At Night",
+      "pageview": 3039,
+      "preview": 633,
+      "click": 1364,
+      "total_events": 5036,
+      "CTR_%": 44.88,
+      "Preview_%": 20.83,
+      "PV_Share_%": 2.14
+    },
+    {
+      "linkid": "a107c329-5d35-4c7d-8050-50bc69ce7dbc",
+      "artist": "Bella Poarch",
+      "track": "Build a Bitch",
+      "pageview": 2440,
+      "preview": 612,
+      "click": 827,
+      "total_events": 3879,
+      "CTR_%": 33.89,
+      "Preview_%": 25.08,
+      "PV_Share_%": 1.72
+    },
+    {
+      "linkid": "190c7170-4044-4c97-9709-926917155b02",
+      "artist": "KenTheMan",
+      "track": "I'm Perfect",
+      "pageview": 2225,
+      "preview": 433,
+      "click": 878,
+      "total_events": 3536,
+      "CTR_%": 39.46,
+      "Preview_%": 19.46,
+      "PV_Share_%": 1.57
+    },
+    {
+      "linkid": "fbf4b935-f961-4b13-b1d8-45ad47093559",
+      "artist": "Kayla Nicole, Taylor Girlz, Flo Milli",
+      "track": "Bundles 2 (feat. Flo Milli, Taylor Girlz)",
+      "pageview": 1779,
+      "preview": 215,
+      "click": 629,
+      "total_events": 2623,
+      "CTR_%": 35.36,
+      "Preview_%": 12.09,
+      "PV_Share_%": 1.25
+    }
+  ],
+  "best_ctr_links": [
+    {
+      "artist": "Sueco",
+      "track": "Paralyzed",
+      "pageview": 438,
+      "preview": 76,
+      "click": 250,
+      "CTR_%": 57.08,
+      "Preview_%": 17.35
+    },
+    {
+      "artist": "Kodak Black",
+      "track": "Senseless",
+      "pageview": 309,
+      "preview": 31,
+      "click": 175,
+      "CTR_%": 56.63,
+      "Preview_%": 10.03
+    },
+    {
+      "artist": "Kodak Black, Rod Wave",
+      "track": "Before I Go (feat. Rod Wave)",
+      "pageview": 270,
+      "preview": 41,
+      "click": 150,
+      "CTR_%": 55.56,
+      "Preview_%": 15.19
+    },
+    {
+      "artist": "ScHoolboy Q, Kendrick Lamar",
+      "track": "Collard Greens",
+      "pageview": 313,
+      "preview": 27,
+      "click": 171,
+      "CTR_%": 54.63,
+      "Preview_%": 8.63
+    },
+    {
+      "artist": "Lil Tecca, Gunna",
+      "track": "REPEAT IT (with Gunna)",
+      "pageview": 776,
+      "preview": 0,
+      "click": 419,
+      "CTR_%": 53.99,
+      "Preview_%": 0.0
+    },
+    {
+      "artist": "Soldier Kidd",
+      "track": "Like Dat (Motion)",
+      "pageview": 461,
+      "preview": 65,
+      "click": 248,
+      "CTR_%": 53.8,
+      "Preview_%": 14.1
+    },
+    {
+      "artist": "KA$HDAMI",
+      "track": "Reparations!",
+      "pageview": 645,
+      "preview": 0,
+      "click": 343,
+      "CTR_%": 53.18,
+      "Preview_%": 0.0
+    },
+    {
+      "artist": "Capella Grey",
+      "track": "GYALIS",
+      "pageview": 856,
+      "preview": 75,
+      "click": 455,
+      "CTR_%": 53.15,
+      "Preview_%": 8.76
+    }
+  ],
+  "worst_ctr_links": [
+    {
+      "artist": "DLJ, BID\u00d8",
+      "track": "To the Moon",
+      "pageview": 563,
+      "preview": 141,
+      "click": 123,
+      "CTR_%": 21.85,
+      "Preview_%": 25.04
+    },
+    {
+      "artist": "Uzumaki Baka",
+      "track": "Agar Tum Sath Ho Remix",
+      "pageview": 884,
+      "preview": 183,
+      "click": 231,
+      "CTR_%": 26.13,
+      "Preview_%": 20.7
+    },
+    {
+      "artist": "Kreepa",
+      "track": "Oh No (Instrumental)",
+      "pageview": 617,
+      "preview": 112,
+      "click": 166,
+      "CTR_%": 26.9,
+      "Preview_%": 18.15
+    },
+    {
+      "artist": "Kina Grannis",
+      "track": "Future Memories",
+      "pageview": 216,
+      "preview": 57,
+      "click": 59,
+      "CTR_%": 27.31,
+      "Preview_%": 26.39
+    },
+    {
+      "artist": "Mohamed Hamaki",
+      "track": "Baeit Maah",
+      "pageview": 1195,
+      "preview": 253,
+      "click": 340,
+      "CTR_%": 28.45,
+      "Preview_%": 21.17
+    },
+    {
+      "artist": "Summer Walker, Drake",
+      "track": "Girls Need Love (with Drake) - Remix",
+      "pageview": 428,
+      "preview": 78,
+      "click": 122,
+      "CTR_%": 28.5,
+      "Preview_%": 18.22
+    },
+    {
+      "artist": "Billie Eilish, Khalid",
+      "track": "lovely (with Khalid)",
+      "pageview": 240,
+      "preview": 61,
+      "click": 69,
+      "CTR_%": 28.75,
+      "Preview_%": 25.42
+    },
+    {
+      "artist": "Anne-Marie",
+      "track": "Beautiful",
+      "pageview": 219,
+      "preview": 53,
+      "click": 63,
+      "CTR_%": 28.77,
+      "Preview_%": 24.2
+    }
+  ]
+}

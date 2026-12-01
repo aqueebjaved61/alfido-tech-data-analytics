@@ -1,0 +1,470 @@
+{
+  "dataset": {
+    "primary_file": "ecommerce_customer_data_custom_ratios.csv",
+    "secondary_file": "ecommerce_customer_data_large.csv",
+    "rows": 250000,
+    "columns_raw": 13,
+    "columns_clean": 20,
+    "unique_customers": 49673,
+    "date_min": "2020-01-01",
+    "date_max": "2023-09-15",
+    "total_revenue": 681342683.0,
+    "mean_aov": 2725.37,
+    "median_aov": 2724.0,
+    "mean_age": 43.94,
+    "median_age": 44.0,
+    "missing_returns_count": 47596,
+    "missing_returns_pct": 19.04,
+    "observed_return_rate_pct": 49.79,
+    "exact_price_qty_matches": 48,
+    "age_mismatches": 0,
+    "one_time_buyers": 1685,
+    "one_time_pct": 3.39,
+    "mean_orders_per_cust": 5.03,
+    "median_orders_per_cust": 5.0,
+    "mean_gap_days": 206.1,
+    "median_gap_days": 148.1,
+    "iqr_gap_days": [
+      61.8,
+      292.6
+    ],
+    "customer_churn_rate_pct": 20.01,
+    "tx_churn_rate_pct": 19.95
+  },
+  "beginner_stats": [
+    {
+      "Column": "Customer ID",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 49673,
+      "Mean": 25004.04,
+      "Median": 25018.0,
+      "Mode": "36437",
+      "Min": 1.0,
+      "Max": 50000.0
+    },
+    {
+      "Column": "Purchase Date",
+      "Dtype": "object",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 249736,
+      "Mean": "N/A",
+      "Median": "N/A",
+      "Mode": "2022-05-08 12:58:55",
+      "Min": "2020-01-01 00:15:00",
+      "Max": "2023-09-15 12:24:08"
+    },
+    {
+      "Column": "Product Category",
+      "Dtype": "object",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 4,
+      "Mean": "N/A",
+      "Median": "N/A",
+      "Mode": "Clothing",
+      "Min": "Books",
+      "Max": "Home"
+    },
+    {
+      "Column": "Product Price",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 491,
+      "Mean": 254.66,
+      "Median": 255.0,
+      "Mode": "100",
+      "Min": 10.0,
+      "Max": 500.0
+    },
+    {
+      "Column": "Quantity",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 5,
+      "Mean": 3.0,
+      "Median": 3.0,
+      "Mode": "1",
+      "Min": 1.0,
+      "Max": 5.0
+    },
+    {
+      "Column": "Total Purchase Amount",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 5247,
+      "Mean": 2725.37,
+      "Median": 2724.0,
+      "Mode": "2786",
+      "Min": 100.0,
+      "Max": 5350.0
+    },
+    {
+      "Column": "Payment Method",
+      "Dtype": "object",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 4,
+      "Mean": "N/A",
+      "Median": "N/A",
+      "Mode": "Credit Card",
+      "Min": "Cash",
+      "Max": "PayPal"
+    },
+    {
+      "Column": "Customer Age",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 53,
+      "Mean": 43.94,
+      "Median": 44.0,
+      "Mode": "58",
+      "Min": 18.0,
+      "Max": 70.0
+    },
+    {
+      "Column": "Returns",
+      "Dtype": "float64",
+      "Non_Null": 202404,
+      "Missing_Count": 47596,
+      "Missing_%": 19.04,
+      "Unique_Values": 2,
+      "Mean": 0.5,
+      "Median": 0.0,
+      "Mode": "0.0",
+      "Min": 0.0,
+      "Max": 1.0
+    },
+    {
+      "Column": "Customer Name",
+      "Dtype": "object",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 39920,
+      "Mean": "N/A",
+      "Median": "N/A",
+      "Mode": "Michael Smith",
+      "Min": "Aaron Acosta",
+      "Max": "Zoe Lucero"
+    },
+    {
+      "Column": "Age",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 53,
+      "Mean": 43.94,
+      "Median": 44.0,
+      "Mode": "58",
+      "Min": 18.0,
+      "Max": 70.0
+    },
+    {
+      "Column": "Gender",
+      "Dtype": "object",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 2,
+      "Mean": "N/A",
+      "Median": "N/A",
+      "Mode": "Female",
+      "Min": "Female",
+      "Max": "Male"
+    },
+    {
+      "Column": "Churn",
+      "Dtype": "int64",
+      "Non_Null": 250000,
+      "Missing_Count": 0,
+      "Missing_%": 0.0,
+      "Unique_Values": 2,
+      "Mean": 0.2,
+      "Median": 0.0,
+      "Mode": "0",
+      "Min": 0.0,
+      "Max": 1.0
+    }
+  ],
+  "category_summary": [
+    {
+      "category": "Books",
+      "orders": 74912,
+      "order_share_pct": 29.96,
+      "revenue": 204939601.0,
+      "revenue_share_pct": 30.08
+    },
+    {
+      "category": "Clothing",
+      "orders": 75052,
+      "order_share_pct": 30.02,
+      "revenue": 204532405.0,
+      "revenue_share_pct": 30.02
+    },
+    {
+      "category": "Electronics",
+      "orders": 50185,
+      "order_share_pct": 20.07,
+      "revenue": 136599467.0,
+      "revenue_share_pct": 20.05
+    },
+    {
+      "category": "Home",
+      "orders": 49851,
+      "order_share_pct": 19.94,
+      "revenue": 135271210.0,
+      "revenue_share_pct": 19.85
+    }
+  ],
+  "payment_summary": [
+    {
+      "method": "Credit Card",
+      "orders": 100486,
+      "share_pct": 40.19
+    },
+    {
+      "method": "PayPal",
+      "orders": 74837,
+      "share_pct": 29.93
+    },
+    {
+      "method": "Cash",
+      "orders": 49894,
+      "share_pct": 19.96
+    },
+    {
+      "method": "Crypto",
+      "orders": 24783,
+      "share_pct": 9.91
+    }
+  ],
+  "age_summary": [
+    {
+      "AgeBand": "18-25",
+      "Customers": 7616,
+      "Mean_LTV": 13183.3778,
+      "Mean_AOV": 2614.2665,
+      "Mean_Freq": 5.0353,
+      "Churn_Rate": 0.2092
+    },
+    {
+      "AgeBand": "26-35",
+      "Customers": 9334,
+      "Mean_LTV": 13345.7143,
+      "Mean_AOV": 2654.5335,
+      "Mean_Freq": 5.0253,
+      "Churn_Rate": 0.1975
+    },
+    {
+      "AgeBand": "36-45",
+      "Customers": 9362,
+      "Mean_LTV": 13662.9344,
+      "Mean_AOV": 2706.8866,
+      "Mean_Freq": 5.0402,
+      "Churn_Rate": 0.1978
+    },
+    {
+      "AgeBand": "46-55",
+      "Customers": 9301,
+      "Mean_LTV": 13881.0321,
+      "Mean_AOV": 2763.8788,
+      "Mean_Freq": 5.0267,
+      "Churn_Rate": 0.1997
+    },
+    {
+      "AgeBand": "56-70",
+      "Customers": 14060,
+      "Mean_LTV": 14178.4715,
+      "Mean_AOV": 2816.8398,
+      "Mean_Freq": 5.036,
+      "Churn_Rate": 0.1989
+    }
+  ],
+  "kmeans_eval": [
+    {
+      "k": 2,
+      "Inertia": 85011.9,
+      "Silhouette": 0.3843
+    },
+    {
+      "k": 3,
+      "Inertia": 63218.1,
+      "Silhouette": 0.3306
+    },
+    {
+      "k": 4,
+      "Inertia": 48958.9,
+      "Silhouette": 0.3138
+    },
+    {
+      "k": 5,
+      "Inertia": 41739.4,
+      "Silhouette": 0.3143
+    },
+    {
+      "k": 6,
+      "Inertia": 35676.4,
+      "Silhouette": 0.2976
+    }
+  ],
+  "segments": [
+    {
+      "segment": "High-Value Loyalists",
+      "customers": 15716,
+      "customer_share_pct": 31.64,
+      "mean_recency": 202.3,
+      "median_recency": 164.0,
+      "mean_freq": 7.1,
+      "mean_monetary": 20067.22,
+      "total_revenue": 315376394.0,
+      "revenue_share_pct": 46.29,
+      "mean_age": 44.36,
+      "observed_return_rate_pct": 50.08,
+      "churn_rate_pct": 19.89,
+      "revenue_at_risk": 62778833.0
+    },
+    {
+      "segment": "Active Recent Champions",
+      "customers": 8936,
+      "customer_share_pct": 17.99,
+      "mean_recency": 29.1,
+      "median_recency": 27.0,
+      "mean_freq": 5.82,
+      "mean_monetary": 15771.59,
+      "total_revenue": 140934944.0,
+      "revenue_share_pct": 20.68,
+      "mean_age": 43.91,
+      "observed_return_rate_pct": 49.97,
+      "churn_rate_pct": 20.27,
+      "revenue_at_risk": 28400091.0
+    },
+    {
+      "segment": "Moderate Lapsing Core",
+      "customers": 18156,
+      "customer_share_pct": 36.55,
+      "mean_recency": 333.1,
+      "median_recency": 282.0,
+      "mean_freq": 4.03,
+      "mean_monetary": 10719.9,
+      "total_revenue": 194630593.0,
+      "revenue_share_pct": 28.57,
+      "mean_age": 43.82,
+      "observed_return_rate_pct": 49.41,
+      "churn_rate_pct": 19.89,
+      "revenue_at_risk": 38702272.0
+    },
+    {
+      "segment": "Dormant Low-Engagement",
+      "customers": 6865,
+      "customer_share_pct": 13.82,
+      "mean_recency": 509.8,
+      "median_recency": 458.0,
+      "mean_freq": 1.95,
+      "mean_monetary": 4428.37,
+      "total_revenue": 30400752.0,
+      "revenue_share_pct": 4.46,
+      "mean_age": 43.36,
+      "observed_return_rate_pct": 48.71,
+      "churn_rate_pct": 20.29,
+      "revenue_at_risk": 6154961.0
+    }
+  ],
+  "cohort_retention": {
+    "2020": {
+      "2020": 100.0,
+      "2021": 73.86,
+      "2022": 73.97,
+      "2023": 61.81
+    },
+    "2021": {
+      "2020": 0.0,
+      "2021": 100.0,
+      "2022": 73.12,
+      "2023": 60.95
+    },
+    "2022": {
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 100.0,
+      "2023": 61.37
+    },
+    "2023": {
+      "2020": 0.0,
+      "2021": 0.0,
+      "2022": 0.0,
+      "2023": 100.0
+    }
+  },
+  "cohort_sizes": {
+    "2020": 37131,
+    "2021": 9509,
+    "2022": 2488,
+    "2023": 545
+  },
+  "risk_matrix": [
+    {
+      "quadrant": "Healthy Retained",
+      "customers": 29663,
+      "customer_pct": 59.72,
+      "revenue": 442325759.0,
+      "revenue_pct": 64.92,
+      "mean_ltv": 14911.7
+    },
+    {
+      "quadrant": "Silent Dormant (>365d, Churn=0)",
+      "customers": 10068,
+      "customer_pct": 20.27,
+      "revenue": 102980767.0,
+      "revenue_pct": 15.11,
+      "mean_ltv": 10228.52
+    },
+    {
+      "quadrant": "Active Churned Risk (<=365d, Churn=1)",
+      "customers": 7436,
+      "customer_pct": 14.97,
+      "revenue": 110690845.0,
+      "revenue_pct": 16.25,
+      "mean_ltv": 14885.8
+    },
+    {
+      "quadrant": "Dual-Risk Lost (>365d, Churn=1)",
+      "customers": 2506,
+      "customer_pct": 5.04,
+      "revenue": 25345312.0,
+      "revenue_pct": 3.72,
+      "mean_ltv": 10113.85
+    }
+  ],
+  "stats_tests": {
+    "age_vs_amount_r": 0.0518,
+    "age_vs_amount_p": "2.32e-148",
+    "gender_vs_churn_chi2": 2.382,
+    "gender_vs_churn_p": 0.1227,
+    "ageband_vs_churn_chi2": 4.753,
+    "ageband_vs_churn_p": 0.3136,
+    "rfm_churn_corr": {
+      "Recency": -0.0038,
+      "Frequency": -0.0037,
+      "Monetary": -0.0025,
+      "AvgOrderValue": 0.0022,
+      "ObservedReturnRate": 0.0045,
+      "Age": -0.0064
+    }
+  }
+}

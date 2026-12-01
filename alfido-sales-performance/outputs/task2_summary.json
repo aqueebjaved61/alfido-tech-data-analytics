@@ -1,0 +1,2280 @@
+{
+  "dataset": {
+    "file": "superstore_final_dataset.csv",
+    "encoding": "latin1",
+    "raw_rows": 9800,
+    "exact_duplicates_removed": 1,
+    "clean_rows": 9799,
+    "columns": 18,
+    "missing_postal_fixed": 11,
+    "date_min": "2015-01-03",
+    "date_max": "2018-12-30",
+    "total_revenue": 2261255.41,
+    "raw_revenue": 2261536.78,
+    "total_orders": 4922,
+    "unique_customers": 793,
+    "unique_product_ids": 1861,
+    "unique_product_names": 1849,
+    "aov_mean": 459.42,
+    "aov_median": 151.88,
+    "line_mean": 230.76,
+    "line_median": 54.48,
+    "items_per_order": 1.99,
+    "repeat_cust_pct": 98.36,
+    "mean_orders_per_cust": 6.21,
+    "avg_lead_days": 3.96,
+    "median_lead_days": 4.0,
+    "q4_share_pct": 38.52,
+    "sep_dec_share_pct": 51.8,
+    "pareto_50_skus": 132,
+    "pareto_50_pct": 7.1,
+    "pareto_80_skus": 412,
+    "pareto_80_pct": 22.1,
+    "top3_states_share_pct": 40.74,
+    "top7_subcat_share_pct": 71.9
+  },
+  "yoy": [
+    {
+      "year": 2015,
+      "revenue": 479574.84,
+      "orders": 947,
+      "line_items": 1952,
+      "customers": 589,
+      "aov": 506.41,
+      "rev_yoy_pct": null,
+      "ord_yoy_pct": null
+    },
+    {
+      "year": 2016,
+      "revenue": 459436.01,
+      "orders": 1019,
+      "line_items": 2055,
+      "customers": 567,
+      "aov": 450.87,
+      "rev_yoy_pct": -4.2,
+      "ord_yoy_pct": 7.6
+    },
+    {
+      "year": 2017,
+      "revenue": 600192.55,
+      "orders": 1295,
+      "line_items": 2534,
+      "customers": 635,
+      "aov": 463.47,
+      "rev_yoy_pct": 30.64,
+      "ord_yoy_pct": 27.09
+    },
+    {
+      "year": 2018,
+      "revenue": 722052.02,
+      "orders": 1661,
+      "line_items": 3258,
+      "customers": 690,
+      "aov": 434.71,
+      "rev_yoy_pct": 20.3,
+      "ord_yoy_pct": 28.26
+    }
+  ],
+  "monthly_seasonality": [
+    {
+      "month": 1,
+      "month_name": "Jan",
+      "revenue": 94291.63,
+      "orders": 174,
+      "rev_share_pct": 4.17
+    },
+    {
+      "month": 2,
+      "month_name": "Feb",
+      "revenue": 59371.12,
+      "orders": 161,
+      "rev_share_pct": 2.63
+    },
+    {
+      "month": 3,
+      "month_name": "Mar",
+      "revenue": 197573.59,
+      "orders": 346,
+      "rev_share_pct": 8.74
+    },
+    {
+      "month": 4,
+      "month_name": "Apr",
+      "revenue": 136001.63,
+      "orders": 337,
+      "rev_share_pct": 6.01
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "revenue": 154086.72,
+      "orders": 363,
+      "rev_share_pct": 6.81
+    },
+    {
+      "month": 6,
+      "month_name": "Jun",
+      "revenue": 145837.52,
+      "orders": 354,
+      "rev_share_pct": 6.45
+    },
+    {
+      "month": 7,
+      "month_name": "Jul",
+      "revenue": 145535.69,
+      "orders": 331,
+      "rev_share_pct": 6.44
+    },
+    {
+      "month": 8,
+      "month_name": "Aug",
+      "revenue": 157315.93,
+      "orders": 335,
+      "rev_share_pct": 6.96
+    },
+    {
+      "month": 9,
+      "month_name": "Sep",
+      "revenue": 300103.41,
+      "orders": 674,
+      "rev_share_pct": 13.27
+    },
+    {
+      "month": 10,
+      "month_name": "Oct",
+      "revenue": 199496.29,
+      "orders": 411,
+      "rev_share_pct": 8.82
+    },
+    {
+      "month": 11,
+      "month_name": "Nov",
+      "revenue": 350161.71,
+      "orders": 743,
+      "rev_share_pct": 15.49
+    },
+    {
+      "month": 12,
+      "month_name": "Dec",
+      "revenue": 321480.17,
+      "orders": 693,
+      "rev_share_pct": 14.22
+    }
+  ],
+  "monthly_timeseries": [
+    {
+      "ym": "2015-01",
+      "revenue": 14205.71,
+      "orders": 30
+    },
+    {
+      "ym": "2015-02",
+      "revenue": 4519.89,
+      "orders": 28
+    },
+    {
+      "ym": "2015-03",
+      "revenue": 55205.8,
+      "orders": 69
+    },
+    {
+      "ym": "2015-04",
+      "revenue": 27625.48,
+      "orders": 63
+    },
+    {
+      "ym": "2015-05",
+      "revenue": 23644.3,
+      "orders": 68
+    },
+    {
+      "ym": "2015-06",
+      "revenue": 34322.94,
+      "orders": 64
+    },
+    {
+      "ym": "2015-07",
+      "revenue": 33781.54,
+      "orders": 64
+    },
+    {
+      "ym": "2015-08",
+      "revenue": 27117.54,
+      "orders": 70
+    },
+    {
+      "ym": "2015-09",
+      "revenue": 81623.53,
+      "orders": 129
+    },
+    {
+      "ym": "2015-10",
+      "revenue": 31453.39,
+      "orders": 78
+    },
+    {
+      "ym": "2015-11",
+      "revenue": 77907.66,
+      "orders": 145
+    },
+    {
+      "ym": "2015-12",
+      "revenue": 68167.06,
+      "orders": 139
+    },
+    {
+      "ym": "2016-01",
+      "revenue": 18066.96,
+      "orders": 29
+    },
+    {
+      "ym": "2016-02",
+      "revenue": 11951.41,
+      "orders": 36
+    },
+    {
+      "ym": "2016-03",
+      "revenue": 32339.32,
+      "orders": 75
+    },
+    {
+      "ym": "2016-04",
+      "revenue": 34154.47,
+      "orders": 71
+    },
+    {
+      "ym": "2016-05",
+      "revenue": 29959.53,
+      "orders": 72
+    },
+    {
+      "ym": "2016-06",
+      "revenue": 23599.37,
+      "orders": 66
+    },
+    {
+      "ym": "2016-07",
+      "revenue": 28608.26,
+      "orders": 64
+    },
+    {
+      "ym": "2016-08",
+      "revenue": 36818.34,
+      "orders": 67
+    },
+    {
+      "ym": "2016-09",
+      "revenue": 63133.61,
+      "orders": 137
+    },
+    {
+      "ym": "2016-10",
+      "revenue": 31011.74,
+      "orders": 86
+    },
+    {
+      "ym": "2016-11",
+      "revenue": 75249.4,
+      "orders": 157
+    },
+    {
+      "ym": "2016-12",
+      "revenue": 74543.6,
+      "orders": 159
+    },
+    {
+      "ym": "2017-01",
+      "revenue": 18542.49,
+      "orders": 48
+    },
+    {
+      "ym": "2017-02",
+      "revenue": 22978.81,
+      "orders": 45
+    },
+    {
+      "ym": "2017-03",
+      "revenue": 51165.06,
+      "orders": 85
+    },
+    {
+      "ym": "2017-04",
+      "revenue": 38679.77,
+      "orders": 88
+    },
+    {
+      "ym": "2017-05",
+      "revenue": 56656.91,
+      "orders": 107
+    },
+    {
+      "ym": "2017-06",
+      "revenue": 39724.49,
+      "orders": 95
+    },
+    {
+      "ym": "2017-07",
+      "revenue": 38320.78,
+      "orders": 95
+    },
+    {
+      "ym": "2017-08",
+      "revenue": 30542.2,
+      "orders": 89
+    },
+    {
+      "ym": "2017-09",
+      "revenue": 69193.39,
+      "orders": 186
+    },
+    {
+      "ym": "2017-10",
+      "revenue": 59583.03,
+      "orders": 103
+    },
+    {
+      "ym": "2017-11",
+      "revenue": 79066.5,
+      "orders": 182
+    },
+    {
+      "ym": "2017-12",
+      "revenue": 95739.12,
+      "orders": 172
+    },
+    {
+      "ym": "2018-01",
+      "revenue": 43476.47,
+      "orders": 67
+    },
+    {
+      "ym": "2018-02",
+      "revenue": 19921.0,
+      "orders": 52
+    },
+    {
+      "ym": "2018-03",
+      "revenue": 58863.41,
+      "orders": 117
+    },
+    {
+      "ym": "2018-04",
+      "revenue": 35541.91,
+      "orders": 115
+    },
+    {
+      "ym": "2018-05",
+      "revenue": 43825.98,
+      "orders": 116
+    },
+    {
+      "ym": "2018-06",
+      "revenue": 48190.73,
+      "orders": 129
+    },
+    {
+      "ym": "2018-07",
+      "revenue": 44825.1,
+      "orders": 108
+    },
+    {
+      "ym": "2018-08",
+      "revenue": 62837.85,
+      "orders": 109
+    },
+    {
+      "ym": "2018-09",
+      "revenue": 86152.89,
+      "orders": 222
+    },
+    {
+      "ym": "2018-10",
+      "revenue": 77448.13,
+      "orders": 144
+    },
+    {
+      "ym": "2018-11",
+      "revenue": 117938.15,
+      "orders": 259
+    },
+    {
+      "ym": "2018-12",
+      "revenue": 83030.39,
+      "orders": 223
+    }
+  ],
+  "regions": [
+    {
+      "region": "West",
+      "revenue": 710219.68,
+      "rev_share_pct": 31.41,
+      "orders": 1587,
+      "customers": 681,
+      "aov": 447.52,
+      "avg_lead_days": 3.93
+    },
+    {
+      "region": "East",
+      "revenue": 669237.35,
+      "rev_share_pct": 29.6,
+      "orders": 1369,
+      "customers": 669,
+      "aov": 488.85,
+      "avg_lead_days": 3.91
+    },
+    {
+      "region": "Central",
+      "revenue": 492646.91,
+      "rev_share_pct": 21.79,
+      "orders": 1156,
+      "customers": 626,
+      "aov": 426.17,
+      "avg_lead_days": 4.07
+    },
+    {
+      "region": "South",
+      "revenue": 389151.46,
+      "rev_share_pct": 17.21,
+      "orders": 810,
+      "customers": 509,
+      "aov": 480.43,
+      "avg_lead_days": 3.96
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Consumer",
+      "revenue": 1148060.53,
+      "rev_share_pct": 50.77,
+      "orders": 2537,
+      "customers": 409,
+      "aov": 452.53
+    },
+    {
+      "segment": "Corporate",
+      "revenue": 688494.07,
+      "rev_share_pct": 30.45,
+      "orders": 1491,
+      "customers": 236,
+      "aov": 461.77
+    },
+    {
+      "segment": "Home Office",
+      "revenue": 424700.8,
+      "rev_share_pct": 18.78,
+      "orders": 894,
+      "customers": 148,
+      "aov": 475.06
+    }
+  ],
+  "ship_modes": [
+    {
+      "ship_mode": "Standard Class",
+      "revenue": 1340549.94,
+      "orders": 2945,
+      "order_share_pct": 59.83,
+      "avg_lead_days": 5.01
+    },
+    {
+      "ship_mode": "Second Class",
+      "revenue": 449914.18,
+      "orders": 944,
+      "order_share_pct": 19.18,
+      "avg_lead_days": 3.25
+    },
+    {
+      "ship_mode": "First Class",
+      "revenue": 345572.26,
+      "orders": 772,
+      "order_share_pct": 15.68,
+      "avg_lead_days": 2.18
+    },
+    {
+      "ship_mode": "Same Day",
+      "revenue": 125219.04,
+      "orders": 261,
+      "order_share_pct": 5.3,
+      "avg_lead_days": 0.04
+    }
+  ],
+  "categories": [
+    {
+      "category": "Technology",
+      "revenue": 827455.87,
+      "rev_share_pct": 36.59,
+      "line_items": 1813,
+      "orders": 1519,
+      "mean_line": 456.4
+    },
+    {
+      "category": "Furniture",
+      "revenue": 728377.2,
+      "rev_share_pct": 32.21,
+      "line_items": 2077,
+      "orders": 1727,
+      "mean_line": 350.69
+    },
+    {
+      "category": "Office Supplies",
+      "revenue": 705422.33,
+      "rev_share_pct": 31.2,
+      "line_items": 5909,
+      "orders": 3676,
+      "mean_line": 119.38
+    }
+  ],
+  "sub_categories": [
+    {
+      "category": "Technology",
+      "sub_category": "Phones",
+      "revenue": 327782.45,
+      "rev_share_pct": 14.5,
+      "line_items": 876,
+      "mean_line": 374.18
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Chairs",
+      "revenue": 322541.36,
+      "rev_share_pct": 14.26,
+      "line_items": 606,
+      "mean_line": 532.25
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Storage",
+      "revenue": 219343.39,
+      "rev_share_pct": 9.7,
+      "line_items": 832,
+      "mean_line": 263.63
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Tables",
+      "revenue": 202810.63,
+      "rev_share_pct": 8.97,
+      "line_items": 314,
+      "mean_line": 645.89
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Binders",
+      "revenue": 200028.79,
+      "rev_share_pct": 8.85,
+      "line_items": 1492,
+      "mean_line": 134.07
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Machines",
+      "revenue": 189238.63,
+      "rev_share_pct": 8.37,
+      "line_items": 115,
+      "mean_line": 1645.55
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Accessories",
+      "revenue": 164186.7,
+      "rev_share_pct": 7.26,
+      "line_items": 756,
+      "mean_line": 217.18
+    },
+    {
+      "category": "Technology",
+      "sub_category": "Copiers",
+      "revenue": 146248.09,
+      "rev_share_pct": 6.47,
+      "line_items": 66,
+      "mean_line": 2215.88
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Bookcases",
+      "revenue": 113813.2,
+      "rev_share_pct": 5.03,
+      "line_items": 226,
+      "mean_line": 503.6
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Appliances",
+      "revenue": 104618.4,
+      "rev_share_pct": 4.63,
+      "line_items": 459,
+      "mean_line": 227.93
+    },
+    {
+      "category": "Furniture",
+      "sub_category": "Furnishings",
+      "revenue": 89212.02,
+      "rev_share_pct": 3.95,
+      "line_items": 931,
+      "mean_line": 95.82
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Paper",
+      "revenue": 76828.3,
+      "rev_share_pct": 3.4,
+      "line_items": 1338,
+      "mean_line": 57.42
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Supplies",
+      "revenue": 46420.31,
+      "rev_share_pct": 2.05,
+      "line_items": 184,
+      "mean_line": 252.28
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Art",
+      "revenue": 26705.41,
+      "rev_share_pct": 1.18,
+      "line_items": 785,
+      "mean_line": 34.02
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Envelopes",
+      "revenue": 16128.05,
+      "rev_share_pct": 0.71,
+      "line_items": 248,
+      "mean_line": 65.03
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Labels",
+      "revenue": 12347.73,
+      "rev_share_pct": 0.55,
+      "line_items": 357,
+      "mean_line": 34.59
+    },
+    {
+      "category": "Office Supplies",
+      "sub_category": "Fasteners",
+      "revenue": 3001.96,
+      "rev_share_pct": 0.13,
+      "line_items": 214,
+      "mean_line": 14.03
+    }
+  ],
+  "top10_products": [
+    {
+      "Product_ID": "TEC-CO-10004722",
+      "Product_Name": "Canon imageCLASS 2200 Advanced Copier",
+      "Category": "Technology",
+      "Sub_Category": "Copiers",
+      "Revenue": 61599.82,
+      "Orders": 5,
+      "Rev_Share_%": 2.72
+    },
+    {
+      "Product_ID": "OFF-BI-10003527",
+      "Product_Name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+      "Category": "Office Supplies",
+      "Sub_Category": "Binders",
+      "Revenue": 27453.38,
+      "Orders": 10,
+      "Rev_Share_%": 1.21
+    },
+    {
+      "Product_ID": "TEC-MA-10002412",
+      "Product_Name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+      "Category": "Technology",
+      "Sub_Category": "Machines",
+      "Revenue": 22638.48,
+      "Orders": 1,
+      "Rev_Share_%": 1.0
+    },
+    {
+      "Product_ID": "FUR-CH-10002024",
+      "Product_Name": "HON 5400 Series Task Chairs for Big and Tall",
+      "Category": "Furniture",
+      "Sub_Category": "Chairs",
+      "Revenue": 21870.58,
+      "Orders": 8,
+      "Rev_Share_%": 0.97
+    },
+    {
+      "Product_ID": "OFF-BI-10001359",
+      "Product_Name": "GBC DocuBind TL300 Electric Binding System",
+      "Category": "Office Supplies",
+      "Sub_Category": "Binders",
+      "Revenue": 19823.48,
+      "Orders": 11,
+      "Rev_Share_%": 0.88
+    },
+    {
+      "Product_ID": "OFF-BI-10000545",
+      "Product_Name": "GBC Ibimaster 500 Manual ProClick Binding System",
+      "Category": "Office Supplies",
+      "Sub_Category": "Binders",
+      "Revenue": 19024.5,
+      "Orders": 9,
+      "Rev_Share_%": 0.84
+    },
+    {
+      "Product_ID": "TEC-CO-10001449",
+      "Product_Name": "Hewlett Packard LaserJet 3310 Copier",
+      "Category": "Technology",
+      "Sub_Category": "Copiers",
+      "Revenue": 18839.69,
+      "Orders": 8,
+      "Rev_Share_%": 0.83
+    },
+    {
+      "Product_ID": "TEC-MA-10001127",
+      "Product_Name": "HP Designjet T520 Inkjet Large Format Printer - 24 Color",
+      "Category": "Technology",
+      "Sub_Category": "Machines",
+      "Revenue": 18374.9,
+      "Orders": 3,
+      "Rev_Share_%": 0.81
+    },
+    {
+      "Product_ID": "OFF-BI-10004995",
+      "Product_Name": "GBC DocuBind P400 Electric Binding System",
+      "Category": "Office Supplies",
+      "Sub_Category": "Binders",
+      "Revenue": 17965.07,
+      "Orders": 6,
+      "Rev_Share_%": 0.79
+    },
+    {
+      "Product_ID": "OFF-SU-10000151",
+      "Product_Name": "High Speed Automatic Electric Letter Opener",
+      "Category": "Office Supplies",
+      "Sub_Category": "Supplies",
+      "Revenue": 17030.31,
+      "Orders": 3,
+      "Rev_Share_%": 0.75
+    }
+  ],
+  "bottom10_products": [
+    {
+      "Product_ID": "OFF-AP-10002203",
+      "Product_Name": "Eureka Disposable Bags for Sanitaire Vibra Groomer I Upright Vac",
+      "Category": "Office Supplies",
+      "Sub_Category": "Appliances",
+      "Revenue": 1.62,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-LA-10003388",
+      "Product_Name": "Avery 5",
+      "Category": "Office Supplies",
+      "Sub_Category": "Labels",
+      "Revenue": 5.76,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-PA-10000048",
+      "Product_Name": "Xerox 20",
+      "Category": "Office Supplies",
+      "Sub_Category": "Paper",
+      "Revenue": 6.48,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-EN-10001535",
+      "Product_Name": "Grip Seal Envelopes",
+      "Category": "Office Supplies",
+      "Sub_Category": "Envelopes",
+      "Revenue": 7.07,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-SU-10003936",
+      "Product_Name": "Acme Serrated Blade Letter Opener",
+      "Category": "Office Supplies",
+      "Sub_Category": "Supplies",
+      "Revenue": 7.63,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-AR-10003986",
+      "Product_Name": "Avery Hi-Liter Pen Style Six-Color Fluorescent Set",
+      "Category": "Office Supplies",
+      "Sub_Category": "Art",
+      "Revenue": 7.7,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-PA-10003919",
+      "Product_Name": "Xerox 1989",
+      "Category": "Office Supplies",
+      "Sub_Category": "Paper",
+      "Revenue": 7.97,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-AR-10003477",
+      "Product_Name": "4009 Highlighters",
+      "Category": "Office Supplies",
+      "Sub_Category": "Art",
+      "Revenue": 8.04,
+      "Orders": 1
+    },
+    {
+      "Product_ID": "OFF-FA-10001754",
+      "Product_Name": "Stockwell Gold Paper Clips",
+      "Category": "Office Supplies",
+      "Sub_Category": "Fasteners",
+      "Revenue": 8.1,
+      "Orders": 2
+    },
+    {
+      "Product_ID": "OFF-BI-10000494",
+      "Product_Name": "Acco Economy Flexible Poly Round Ring Binder",
+      "Category": "Office Supplies",
+      "Sub_Category": "Binders",
+      "Revenue": 8.35,
+      "Orders": 3
+    }
+  ],
+  "top10_states": [
+    {
+      "Region": "West",
+      "State": "California",
+      "Revenue": 446306.46,
+      "Orders": 1002,
+      "Rev_Share_%": 19.74
+    },
+    {
+      "Region": "East",
+      "State": "New York",
+      "Revenue": 306361.15,
+      "Orders": 547,
+      "Rev_Share_%": 13.55
+    },
+    {
+      "Region": "Central",
+      "State": "Texas",
+      "Revenue": 168572.53,
+      "Orders": 480,
+      "Rev_Share_%": 7.45
+    },
+    {
+      "Region": "West",
+      "State": "Washington",
+      "Revenue": 135206.85,
+      "Orders": 254,
+      "Rev_Share_%": 5.98
+    },
+    {
+      "Region": "East",
+      "State": "Pennsylvania",
+      "Revenue": 116276.65,
+      "Orders": 285,
+      "Rev_Share_%": 5.14
+    },
+    {
+      "Region": "South",
+      "State": "Florida",
+      "Revenue": 88436.53,
+      "Orders": 197,
+      "Rev_Share_%": 3.91
+    },
+    {
+      "Region": "Central",
+      "State": "Illinois",
+      "Revenue": 79236.52,
+      "Orders": 270,
+      "Rev_Share_%": 3.5
+    },
+    {
+      "Region": "Central",
+      "State": "Michigan",
+      "Revenue": 76136.07,
+      "Orders": 116,
+      "Rev_Share_%": 3.37
+    },
+    {
+      "Region": "East",
+      "State": "Ohio",
+      "Revenue": 74848.98,
+      "Orders": 227,
+      "Rev_Share_%": 3.31
+    },
+    {
+      "Region": "South",
+      "State": "Virginia",
+      "Revenue": 70636.72,
+      "Orders": 115,
+      "Rev_Share_%": 3.12
+    }
+  ],
+  "bottom10_states": [
+    {
+      "Region": "Central",
+      "State": "North Dakota",
+      "Revenue": 919.91,
+      "Orders": 2,
+      "Rev_Share_%": 0.04
+    },
+    {
+      "Region": "East",
+      "State": "West Virginia",
+      "Revenue": 1209.82,
+      "Orders": 2,
+      "Rev_Share_%": 0.05
+    },
+    {
+      "Region": "East",
+      "State": "Maine",
+      "Revenue": 1270.53,
+      "Orders": 3,
+      "Rev_Share_%": 0.06
+    },
+    {
+      "Region": "Central",
+      "State": "South Dakota",
+      "Revenue": 1315.56,
+      "Orders": 5,
+      "Rev_Share_%": 0.06
+    },
+    {
+      "Region": "West",
+      "State": "Wyoming",
+      "Revenue": 1603.14,
+      "Orders": 1,
+      "Rev_Share_%": 0.07
+    },
+    {
+      "Region": "East",
+      "State": "District of Columbia",
+      "Revenue": 2865.02,
+      "Orders": 4,
+      "Rev_Share_%": 0.13
+    },
+    {
+      "Region": "Central",
+      "State": "Kansas",
+      "Revenue": 2914.31,
+      "Orders": 14,
+      "Rev_Share_%": 0.13
+    },
+    {
+      "Region": "West",
+      "State": "Idaho",
+      "Revenue": 4382.49,
+      "Orders": 11,
+      "Rev_Share_%": 0.19
+    },
+    {
+      "Region": "Central",
+      "State": "Iowa",
+      "Revenue": 4443.56,
+      "Orders": 16,
+      "Rev_Share_%": 0.2
+    },
+    {
+      "Region": "West",
+      "State": "New Mexico",
+      "Revenue": 4783.52,
+      "Orders": 22,
+      "Rev_Share_%": 0.21
+    }
+  ],
+  "region_category_cube": [
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 20028.02,
+      "Orders": 45,
+      "Line_Items": 54
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 5674.18,
+      "Orders": 16,
+      "Line_Items": 19
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 7112.17,
+      "Orders": 16,
+      "Line_Items": 18
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 26707.01,
+      "Orders": 94,
+      "Line_Items": 168
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 4027.94,
+      "Orders": 51,
+      "Line_Items": 75
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 6046.17,
+      "Orders": 28,
+      "Line_Items": 51
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 19663.8,
+      "Orders": 31,
+      "Line_Items": 35
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 10199.82,
+      "Orders": 17,
+      "Line_Items": 21
+    },
+    {
+      "Year": 2015,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 3461.42,
+      "Orders": 11,
+      "Line_Items": 14
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 26679.35,
+      "Orders": 50,
+      "Line_Items": 63
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 16641.14,
+      "Orders": 30,
+      "Line_Items": 36
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 3231.59,
+      "Orders": 13,
+      "Line_Items": 15
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 16111.86,
+      "Orders": 114,
+      "Line_Items": 172
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 15920.39,
+      "Orders": 55,
+      "Line_Items": 97
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 3624.45,
+      "Orders": 30,
+      "Line_Items": 38
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 33547.51,
+      "Orders": 47,
+      "Line_Items": 55
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 4829.65,
+      "Orders": 16,
+      "Line_Items": 18
+    },
+    {
+      "Year": 2015,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 6785.52,
+      "Orders": 9,
+      "Line_Items": 11
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 12045.99,
+      "Orders": 29,
+      "Line_Items": 33
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 8143.93,
+      "Orders": 19,
+      "Line_Items": 22
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 6752.83,
+      "Orders": 6,
+      "Line_Items": 9
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 8265.61,
+      "Orders": 58,
+      "Line_Items": 88
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 14759.15,
+      "Orders": 53,
+      "Line_Items": 94
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 2761.03,
+      "Orders": 14,
+      "Line_Items": 31
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 11643.63,
+      "Orders": 25,
+      "Line_Items": 28
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 11666.28,
+      "Orders": 20,
+      "Line_Items": 24
+    },
+    {
+      "Year": 2015,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 27336.45,
+      "Orders": 10,
+      "Line_Items": 15
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 26991.93,
+      "Orders": 66,
+      "Line_Items": 76
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 14572.32,
+      "Orders": 36,
+      "Line_Items": 45
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 8323.06,
+      "Orders": 20,
+      "Line_Items": 23
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 31557.18,
+      "Orders": 118,
+      "Line_Items": 199
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 14035.59,
+      "Orders": 70,
+      "Line_Items": 116
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 5696.44,
+      "Orders": 45,
+      "Line_Items": 63
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 29714.92,
+      "Orders": 60,
+      "Line_Items": 74
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 7327.09,
+      "Orders": 24,
+      "Line_Items": 34
+    },
+    {
+      "Year": 2015,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 7689.42,
+      "Orders": 14,
+      "Line_Items": 18
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 22305.92,
+      "Orders": 44,
+      "Line_Items": 57
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 6225.18,
+      "Orders": 25,
+      "Line_Items": 26
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 6677.49,
+      "Orders": 15,
+      "Line_Items": 18
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 11056.83,
+      "Orders": 90,
+      "Line_Items": 137
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 5712.52,
+      "Orders": 50,
+      "Line_Items": 86
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 8626.46,
+      "Orders": 33,
+      "Line_Items": 47
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 16299.51,
+      "Orders": 43,
+      "Line_Items": 53
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 17142.03,
+      "Orders": 24,
+      "Line_Items": 31
+    },
+    {
+      "Year": 2016,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 8379.24,
+      "Orders": 17,
+      "Line_Items": 19
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 27371.26,
+      "Orders": 45,
+      "Line_Items": 56
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 16918.38,
+      "Orders": 34,
+      "Line_Items": 42
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 9520.41,
+      "Orders": 21,
+      "Line_Items": 27
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 24654.04,
+      "Orders": 108,
+      "Line_Items": 180
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 8292.85,
+      "Orders": 70,
+      "Line_Items": 106
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 7131.94,
+      "Orders": 50,
+      "Line_Items": 83
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 32637.46,
+      "Orders": 53,
+      "Line_Items": 68
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 16854.5,
+      "Orders": 30,
+      "Line_Items": 40
+    },
+    {
+      "Year": 2016,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 9844.34,
+      "Orders": 20,
+      "Line_Items": 24
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 16561.45,
+      "Orders": 29,
+      "Line_Items": 36
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 5877.45,
+      "Orders": 24,
+      "Line_Items": 29
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 1405.72,
+      "Orders": 6,
+      "Line_Items": 6
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 21488.0,
+      "Orders": 70,
+      "Line_Items": 114
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 7215.92,
+      "Orders": 43,
+      "Line_Items": 70
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 1524.66,
+      "Orders": 12,
+      "Line_Items": 21
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 11070.79,
+      "Orders": 31,
+      "Line_Items": 35
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 4076.35,
+      "Orders": 14,
+      "Line_Items": 15
+    },
+    {
+      "Year": 2016,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 855.73,
+      "Orders": 4,
+      "Line_Items": 4
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 27394.61,
+      "Orders": 68,
+      "Line_Items": 86
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 11635.86,
+      "Orders": 30,
+      "Line_Items": 34
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 12160.13,
+      "Orders": 21,
+      "Line_Items": 23
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 22349.97,
+      "Orders": 129,
+      "Line_Items": 217
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 10209.48,
+      "Orders": 67,
+      "Line_Items": 95
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 4861.74,
+      "Orders": 40,
+      "Line_Items": 54
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 32166.45,
+      "Orders": 63,
+      "Line_Items": 73
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 9515.09,
+      "Orders": 28,
+      "Line_Items": 34
+    },
+    {
+      "Year": 2016,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 3416.23,
+      "Orders": 8,
+      "Line_Items": 9
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 19360.23,
+      "Orders": 48,
+      "Line_Items": 62
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 25218.93,
+      "Orders": 44,
+      "Line_Items": 48
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 5152.83,
+      "Orders": 19,
+      "Line_Items": 22
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 26539.6,
+      "Orders": 97,
+      "Line_Items": 171
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 9782.7,
+      "Orders": 76,
+      "Line_Items": 109
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 9275.96,
+      "Orders": 37,
+      "Line_Items": 66
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 20543.7,
+      "Orders": 53,
+      "Line_Items": 61
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 24220.49,
+      "Orders": 28,
+      "Line_Items": 33
+    },
+    {
+      "Year": 2017,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 5579.43,
+      "Orders": 19,
+      "Line_Items": 19
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 28366.7,
+      "Orders": 71,
+      "Line_Items": 88
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 12459.89,
+      "Orders": 42,
+      "Line_Items": 48
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 4137.44,
+      "Orders": 18,
+      "Line_Items": 18
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 28805.42,
+      "Orders": 140,
+      "Line_Items": 244
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 17689.64,
+      "Orders": 84,
+      "Line_Items": 140
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 14555.01,
+      "Orders": 50,
+      "Line_Items": 80
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 35207.97,
+      "Orders": 49,
+      "Line_Items": 61
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 22579.8,
+      "Orders": 32,
+      "Line_Items": 38
+    },
+    {
+      "Year": 2017,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 14709.67,
+      "Orders": 24,
+      "Line_Items": 28
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 18857.7,
+      "Orders": 39,
+      "Line_Items": 47
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 7679.21,
+      "Orders": 20,
+      "Line_Items": 23
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 1338.96,
+      "Orders": 13,
+      "Line_Items": 14
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 11246.52,
+      "Orders": 88,
+      "Line_Items": 131
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 8817.02,
+      "Orders": 41,
+      "Line_Items": 67
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 8574.33,
+      "Orders": 30,
+      "Line_Items": 55
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 22999.98,
+      "Orders": 38,
+      "Line_Items": 42
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 10198.66,
+      "Orders": 18,
+      "Line_Items": 19
+    },
+    {
+      "Year": 2017,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 3823.51,
+      "Orders": 11,
+      "Line_Items": 13
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 32132.72,
+      "Orders": 73,
+      "Line_Items": 89
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 30504.02,
+      "Orders": 50,
+      "Line_Items": 59
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 10604.41,
+      "Orders": 27,
+      "Line_Items": 29
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 19059.28,
+      "Orders": 146,
+      "Line_Items": 249
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 17633.94,
+      "Orders": 86,
+      "Line_Items": 142
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 10438.14,
+      "Orders": 56,
+      "Line_Items": 83
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 28023.14,
+      "Orders": 51,
+      "Line_Items": 59
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 18193.02,
+      "Orders": 39,
+      "Line_Items": 49
+    },
+    {
+      "Year": 2017,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 15882.56,
+      "Orders": 21,
+      "Line_Items": 28
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 24410.85,
+      "Orders": 67,
+      "Line_Items": 77
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 12014.24,
+      "Orders": 30,
+      "Line_Items": 40
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 6137.43,
+      "Orders": 24,
+      "Line_Items": 29
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 28003.06,
+      "Orders": 156,
+      "Line_Items": 249
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 19148.96,
+      "Orders": 89,
+      "Line_Items": 143
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 8663.04,
+      "Orders": 64,
+      "Line_Items": 97
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 15292.0,
+      "Orders": 59,
+      "Line_Items": 64
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 12664.51,
+      "Orders": 27,
+      "Line_Items": 30
+    },
+    {
+      "Year": 2018,
+      "Region": "Central",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 15293.25,
+      "Orders": 19,
+      "Line_Items": 28
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 30664.98,
+      "Orders": 78,
+      "Line_Items": 92
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 17819.92,
+      "Orders": 50,
+      "Line_Items": 67
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 12368.95,
+      "Orders": 28,
+      "Line_Items": 38
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 30192.6,
+      "Orders": 174,
+      "Line_Items": 274
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 21783.89,
+      "Orders": 110,
+      "Line_Items": 159
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 11178.73,
+      "Orders": 63,
+      "Line_Items": 94
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 33667.46,
+      "Orders": 77,
+      "Line_Items": 91
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 24107.38,
+      "Orders": 49,
+      "Line_Items": 59
+    },
+    {
+      "Year": 2018,
+      "Region": "East",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 28345.27,
+      "Orders": 30,
+      "Line_Items": 34
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 22786.63,
+      "Orders": 49,
+      "Line_Items": 60
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 7771.23,
+      "Orders": 24,
+      "Line_Items": 26
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 7310.37,
+      "Orders": 14,
+      "Line_Items": 21
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 18446.73,
+      "Orders": 109,
+      "Line_Items": 170
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 14258.32,
+      "Orders": 56,
+      "Line_Items": 86
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 7067.47,
+      "Orders": 39,
+      "Line_Items": 56
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 19289.17,
+      "Orders": 40,
+      "Line_Items": 47
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 20083.36,
+      "Orders": 21,
+      "Line_Items": 25
+    },
+    {
+      "Year": 2018,
+      "Region": "South",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 5151.3,
+      "Orders": 20,
+      "Line_Items": 22
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Consumer",
+      "Revenue": 31737.92,
+      "Orders": 97,
+      "Line_Items": 117
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Corporate",
+      "Revenue": 21165.81,
+      "Orders": 53,
+      "Line_Items": 64
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Furniture",
+      "Segment": "Home Office",
+      "Revenue": 18125.45,
+      "Orders": 41,
+      "Line_Items": 46
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Consumer",
+      "Revenue": 34868.91,
+      "Orders": 197,
+      "Line_Items": 309
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Corporate",
+      "Revenue": 34842.24,
+      "Orders": 122,
+      "Line_Items": 198
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Office Supplies",
+      "Segment": "Home Office",
+      "Revenue": 11913.61,
+      "Orders": 74,
+      "Line_Items": 135
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Consumer",
+      "Revenue": 39244.17,
+      "Orders": 75,
+      "Line_Items": 90
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Corporate",
+      "Revenue": 30383.82,
+      "Orders": 60,
+      "Line_Items": 72
+    },
+    {
+      "Year": 2018,
+      "Region": "West",
+      "Category": "Technology",
+      "Segment": "Home Office",
+      "Revenue": 25849.01,
+      "Orders": 40,
+      "Line_Items": 49
+    }
+  ]
+}
