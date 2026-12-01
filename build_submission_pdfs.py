@@ -96,7 +96,7 @@ def build_one_pager(cfg: dict):
         Paragraph(
             f"<b>GitHub Code &amp; Notebook Link:</b> <font color='#2563EB'>https://github.com/aqueebjaved61/alfido-tech-data-analytics/blob/main/{cfg['folder']}/{cfg['notebook']}</font><br/>"
             f"<b>GitHub Full Report / Slides Link:</b> <font color='#2563EB'>https://github.com/aqueebjaved61/alfido-tech-data-analytics/blob/main/{cfg['folder']}/{cfg['full_report']}</font><br/>"
-            f"<b>Google Drive Large Assets Link:</b> <font color='#2563EB'>https://drive.google.com/drive/folders/&lt;YOUR_DRIVE_FOLDER_ID&gt;  ({cfg['drive_note']})</font>",
+            f"<b>Dataset / Asset Link:</b> <font color='#2563EB'>{cfg['drive_link']}</font>",
             s_link,
         )
     ]], colWidths=[w])
@@ -191,7 +191,7 @@ def main():
             "subtitle": f"Kaggle Dataset: ecommerce_customer_data_custom_ratios.csv ({t1_ds['rows']:,} Orders | {t1_ds['unique_customers']:,} Customers | {t1_ds['date_min']} to {t1_ds['date_max']})",
             "notebook": "Alfido_Customer_Behavior_Analysis.ipynb",
             "full_report": "Alfido_Customer_Behavior_Report.pdf",
-            "drive_note": "Raw 21 MB Kaggle CSVs + 6-Page Full PDF Report",
+            "drive_link": "https://drive.google.com/file/d/1En8d3nAePdebwtlQttfV4drmCk5UDA_C/view?usp=drive_link  |  https://drive.google.com/file/d/1aOaHixkNDnlu4fqb1iqGO7T_nR_GccmG/view?usp=drive_link",
             "kpis": [
                 ("GROSS REVENUE", f"${t1_ds['total_revenue']/1e6:.2f}M", f"Mean AOV: ${t1_ds['mean_aov']:,.0f}"),
                 ("REPEAT BUYERS", f"{100 - t1_ds['one_time_pct']:.1f}%", f"Median gap: {t1_ds['median_gap_days']}d"),
@@ -224,7 +224,7 @@ def main():
             "subtitle": f"Kaggle Dataset: superstore_final_dataset.csv ({t2_ds['clean_rows']:,} Clean Items | {t2_ds['total_orders']:,} Orders | {t2_ds['date_min']} to {t2_ds['date_max']})",
             "notebook": "Alfido_Sales_Performance_Analysis.ipynb",
             "full_report": "Alfido_Sales_Performance_Report.pdf",
-            "drive_note": "Full 5-Page PDF Report + Interactive HTML Dashboard",
+            "drive_link": "https://drive.google.com/file/d/1noUbZkt1OPhYaNTbckQsnyg7F8R38ifg/view?usp=drive_link  (Also includes Interactive HTML Dashboard on GitHub)",
             "kpis": [
                 ("CLEAN REVENUE", f"${t2_ds['total_revenue']/1e6:.2f}M", f"{t2_ds['total_orders']:,} orders ({t2_ds['items_per_order']} items/ord)"),
                 ("MEAN / MED AOV", f"${t2_ds['aov_mean']:,.2f}", f"Med ${t2_ds['aov_median']:,.0f} (-14.2% since '15)"),
@@ -257,7 +257,7 @@ def main():
             "subtitle": f"Kaggle Dataset: traffic.csv ({t3_ds['total_events']:,} Events | {t3_ds['unique_links']:,} Landing Links | {t3_ds['date_min']} to {t3_ds['date_max']})",
             "notebook": "Alfido_Website_Traffic_Analysis.ipynb",
             "full_report": "Alfido_Website_Traffic_Report.pdf",
-            "drive_note": "30.6 MB Raw traffic.csv + 4-Page Full PDF Report",
+            "drive_link": "https://drive.google.com/file/d/1U5t5frUbBJ6y-nWr1oySOfR-1qlHdAgl/view?usp=drive_link  (Raw 30.6 MB traffic.csv)",
             "kpis": [
                 ("LOGGED EVENTS", f"{t3_ds['total_events']:,}", f"{t3_ds['pageviews']:,} pageviews (7 days)"),
                 ("OUTBOUND CTR", f"{t3_ds['overall_ctr_pct']}%", f"{t3_ds['clicks']:,} outbound clicks"),
@@ -290,7 +290,7 @@ def main():
             "subtitle": f"Simulated Case Study: alfido_internship_funnel.csv ({t4_ds['clean_interns']:,} Clean Interns | {t4_ds['date_min']} to {t4_ds['date_max']})",
             "notebook": "Alfido_Open_Case_Internship_Funnel.ipynb",
             "full_report": "Alfido_Open_Case_Presentation.pdf",
-            "drive_note": "Editable PowerPoint (.pptx) + Widescreen Presentation PDF",
+            "drive_link": "https://github.com/aqueebjaved61/alfido-tech-data-analytics/tree/main/alfido-open-case  (Simulated CSV, README &amp; .pptx hosted directly on GitHub)",
             "kpis": [
                 ("CLEAN INTERNS", f"{t4_ds['clean_interns']:,}", "Simulated 18-month cohorts"),
                 ("OFFER ACCEPT", f"{t4_ds['overall_offer_accept_pct']}%", "Drops 30.9 pp if >48h wait"),

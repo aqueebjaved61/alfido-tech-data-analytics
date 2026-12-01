@@ -2,7 +2,7 @@
 
 End-to-end data cleaning, exploratory analysis, statistical modeling, visualization, and executive reporting completed for the **Alfido Tech Data Analytics Internship** (Beginner Level Tasks + Tasks 1–4).
 
-> **Repository & Drive Links:** GitHub repository: `https://github.com/aqueebjaved61/alfido-tech-data-analytics`. Replace `<YOUR_DRIVE_FOLDER_ID>` below (and in `build_submission_pdfs.py` if regenerating 1-page PDFs) after uploading large CSV assets to Google Drive.
+> **Repository & Dataset Links:** GitHub repository: `https://github.com/aqueebjaved61/alfido-tech-data-analytics`. Large raw CSV datasets for Tasks 1–3 are hosted on Google Drive (linked below).
 
 ---
 
@@ -17,12 +17,14 @@ End-to-end data cleaning, exploratory analysis, statistical modeling, visualizat
 
 ---
 
-## Large Assets (Google Drive)
+## Datasets & Large Assets (Google Drive)
 To keep this GitHub repository lightweight, large raw Kaggle CSV files (>20 MB each) are excluded via [`.gitignore`](.gitignore) and hosted on Google Drive:
-- **Google Drive Shared Folder:** `https://drive.google.com/drive/folders/<YOUR_DRIVE_FOLDER_ID>`
-  - `alfido-customer-behavior/data/ecommerce_customer_data_custom_ratios.csv` (~21.4 MB)
-  - `alfido-customer-behavior/data/ecommerce_customer_data_large.csv` (~21.3 MB)
-  - `alfido-website-traffic/data/traffic.csv` (~30.6 MB)
+- **Task 1 (`ecommerce_customer_data_custom_ratios.csv` & `ecommerce_customer_data_large.csv`):**
+  - [Drive File 1](https://drive.google.com/file/d/1En8d3nAePdebwtlQttfV4drmCk5UDA_C/view?usp=drive_link)
+  - [Drive File 2](https://drive.google.com/file/d/1aOaHixkNDnlu4fqb1iqGO7T_nR_GccmG/view?usp=drive_link)
+- **Task 2 (`superstore_final_dataset.csv`):** [Drive Link](https://drive.google.com/file/d/1noUbZkt1OPhYaNTbckQsnyg7F8R38ifg/view?usp=drive_link) (also tracked directly in `alfido-sales-performance/data/`)
+- **Task 3 (`traffic.csv`):** [Drive Link](https://drive.google.com/file/d/1U5t5frUbBJ6y-nWr1oySOfR-1qlHdAgl/view?usp=drive_link)
+- **Task 4 (`alfido_internship_funnel.csv`, simulated):** Tracked directly in [`alfido-open-case/data/`](alfido-open-case/data/alfido_internship_funnel.csv)
 
 ---
 
